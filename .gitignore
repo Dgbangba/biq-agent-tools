@@ -1,0 +1,5 @@
+node_modules/
+.env
+spend-ledger.json
+*.log
+SUBMISSION.md

@@ -1,0 +1,20 @@
+{
+  "resource": "GET /api/x402/v1/brief",
+  "at": "2026-12-07T07:58:24.668Z",
+  "amountUsd": 0.01,
+  "network": "eip155:8453",
+  "txHash": "0x23e8db849bfb3803da490ce0d31e1ca82b029875e1524d6d55c0f1b974ab44c6",
+  "explorerUrl": "https://basescan.org/tx/0x23e8db849bfb3803da490ce0d31e1ca82b029875e1524d6d55c0f1b974ab44c6",
+  "payer": "0x3e03e7929cDFD622f7E54A9AAD999489205A3E1E",
+  "responseSummary": {
+    "asOf": "2026-12-07T07:58:24.254Z",
+    "coins": [
+      "btc",
+      "eth",
+      "sol",
+      "xrp"
+    ],
+    "eventCount": 5,
+    "flagCount": 2
+  }
+}
